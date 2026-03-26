@@ -1,0 +1,22 @@
+/* ── FOOTER ── */
+    footer {
+      background: var(--ink);
+      padding: 1.5rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .footer-logo {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 12px;
+      font-weight: 900;
+      color: var(--acid);
+      text-transform: uppercase;
+    }
+    .footer-copy {
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      color: var(--mute);
+      text-transform: uppercase;
+    }
+

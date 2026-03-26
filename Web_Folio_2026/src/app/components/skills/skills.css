@@ -1,0 +1,47 @@
+  /* ── SKILLS ── */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-bottom: var(--b);
+    }
+    .skill-cell {
+      padding: 1.5rem;
+      border-right: var(--b);
+      border-top: var(--b);
+    }
+    .skill-cell:nth-child(4n) { border-right: none; }
+    .skill-icon {
+      width: 40px;
+      height: 40px;
+      border: var(--b);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Unbounded', sans-serif;
+      font-size: 11px;
+      font-weight: 900;
+      margin-bottom: 1rem;
+      background: var(--ink);
+      color: var(--acid);
+    }
+    .skill-name {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .skill-bar-bg {
+      width: 100%;
+      height: 5px;
+      background: #ddd;
+      border: 1px solid #ccc;
+      margin-bottom: 4px;
+    }
+    .skill-bar-fill {
+      height: 100%;
+      background: var(--ink);
+      width: 0%;
+      transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .skill-pct { font-size: 10px; color: var(--mute); }

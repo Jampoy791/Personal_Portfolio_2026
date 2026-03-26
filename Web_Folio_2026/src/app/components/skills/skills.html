@@ -1,0 +1,17 @@
+ <!-- SKILLS -->
+  <div id="skills">
+    <div class="section-header">
+      <div class="section-title">Tech stack</div>
+      <div class="section-count">008 tools</div>
+    </div>
+    <div class="skills-grid" id="skillsGrid"></div>
+  </div>
+
+  <div class="skill-cell" *ngFor="let s of skills">
+  <div class="skill-icon">{{ s.icon }}</div>
+  <div class="skill-name">{{ s.name }}</div>
+  <div class="skill-bar-bg">
+    <div class="skill-bar-fill" #bar [attr.data-w]="s.pct + '%'"></div>
+  </div>
+  <div class="skill-pct">{{ s.pct }}%</div>
+</div>

@@ -1,1 +1,58 @@
-/* You can add global styles to this file, and also import other style files */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #0a0a0a;
+      --paper: #f5f0e8;
+      --acid: #d4ff00;
+      --punch: #ff3c00;
+      --mute: #b0a898;
+      --b: 3px solid #0a0a0a;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Space Mono', monospace;
+      font-size: 13px;
+    }
+
+     /* ── RESPONSIVE ── */
+    @media (max-width: 640px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-right { display: none; }
+      .work-grid { grid-template-columns: 1fr; }
+      .project-card { border-right: none; border-bottom: var(--b); }
+      .skills-grid { grid-template-columns: 1fr 1fr; }
+      .skill-cell:nth-child(2n) { border-right: none; }
+      .skill-cell:nth-child(4n) { border-right: var(--b); }
+      .contact-section { grid-template-columns: 1fr; }
+      .contact-left { border-right: none; border-bottom: var(--b); }
+      nav { padding: 0 1rem; }
+      .nav-links a { padding: 0 0.75rem; font-size: 10px; }
+    }
+
+    /* ── SECTION HEADER ── */
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: var(--b);
+      padding: 1rem 2rem;
+      background: var(--ink);
+    }
+    .section-title {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--acid);
+    }
+    .section-count {
+      font-size: 10px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--mute);
+    }

@@ -1,0 +1,41 @@
+/* ── CONTACT ── */
+    .contact-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-bottom: var(--b);
+    }
+    .contact-left {
+      padding: 3rem 2rem;
+      border-right: var(--b);
+    }
+    .contact-big {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(28px, 4vw, 48px);
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 1;
+      margin-bottom: 1.5rem;
+    }
+    .contact-big span { display: block; color: var(--acid); -webkit-text-stroke: 2px var(--ink); }
+    .contact-sub { font-size: 12px; line-height: 1.8; color: #555; margin-bottom: 2rem; }
+    .contact-right {
+      padding: 3rem 2rem;
+      display: flex;
+      flex-direction: column;
+    }
+    .contact-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ccc;
+      padding: 1rem 0;
+      text-decoration: none;
+      color: var(--ink);
+      transition: padding 0.1s, background 0.1s;
+    }
+    .contact-link:first-child { border-top: 1px solid #ccc; }
+    .contact-link:hover { background: var(--acid); padding-left: 8px; padding-right: 8px; margin: 0 -8px; }
+    .cl-label { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--mute); }
+    .contact-link:hover .cl-label { color: #555; }
+    .cl-value { font-size: 12px; font-weight: 700; }
+    .cl-arrow { font-size: 16px; }

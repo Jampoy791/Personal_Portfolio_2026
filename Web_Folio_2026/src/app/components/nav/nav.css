@@ -1,0 +1,35 @@
+/* ── NAV ── */
+    nav {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      border-bottom: var(--b);
+      padding: 0 2rem;
+      background: var(--ink);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-logo {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 14px;
+      font-weight: 900;
+      color: var(--acid);
+      padding: 1rem 0;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .nav-links { display: flex; }
+    .nav-links a {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--paper);
+      padding: 0 1.25rem;
+      line-height: 52px;
+      text-decoration: none;
+      border-left: 1px solid #333;
+      transition: background 0.1s, color 0.1s;
+    }
+    .nav-links a:hover { background: var(--acid); color: var(--ink); }
